@@ -1,0 +1,16 @@
+YOUR FULL NAME
+Your Profession
+Your Location
+
+PROFILE
+Write Your Description Here
+
+EDUCATION
+Your Degree or Field — Your Institution (Year — Year)
+
+SKILLS
+Your Technical Skill · Your Design Skill · Your Other Skill
+
+CONTACT
+your@email.com
+Your Phone Number

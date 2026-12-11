@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f7f4">
+    <meta name="description" content="Your Name — Your Profession.">
+    <title>Portfolio — Your Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/config.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <dialog class="welcome-dialog" aria-labelledby="welcome-title">
+        <button class="welcome-close" type="button" aria-label="Tutup pop-up" data-welcome-close>×</button>
+        <span class="welcome-mark" aria-hidden="true">✦</span>
+        <p class="eyebrow">PORTOFOLIO</p>
+        <h2 id="welcome-title">Selamat datang!</h2>
+        <p>Terima kasih sudah berkunjung. Kenali profil saya, lihat kemampuan, dan jelajahi proyek yang pernah saya kerjakan.</p>
+        <a class="button button-primary welcome-action" href="#projects" data-welcome-close>
+            Jelajahi portofolio <span aria-hidden="true">↗</span>
+        </a>
+    </dialog>
+    <header class="site-header" id="top">
+        <nav class="nav container" aria-label="Primary navigation">
+            <a class="brand" href="#home" aria-label="Back to home"><span class="brand-mark">Y</span><span
+                    data-profile="shortName">Your Name</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-menu">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-menu" id="primary-menu">
+                <div class="nav-links">
+                    <a class="nav-link is-active" href="#home">Home</a>
+                    <a class="nav-link" href="#about">About</a>
+                    <a class="nav-link" href="#skills">Skills</a>
+                    <a class="nav-link" href="#services">Services</a>
+                    <a class="nav-link" href="#projects">Projects</a>
+                    <a class="nav-link" href="#experience">Experience</a>
+                    <a class="nav-link" href="#contact">Contact</a>
+                </div>
+                <button class="theme-toggle" type="button" aria-label="Change theme">
+                    <span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">Minimalist
+                        Light</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero section-shell" id="home">
+            <div class="hero-copy reveal reveal--right">
+                <p class="eyebrow"><span class="status-dot"></span><span data-profile="availability">Your
+                        Availability</span></p>
+                <h1 class="hero-title">
+                        <span class="hero-title-static">Hello, I'm <span class="accent-text" data-profile="name">Your Full Name</span><span class="hero-period">.</span></span>
+                        <span class="hero-title-typed" data-typewriter aria-hidden="true"></span>
+                        <span class="hero-title-sizer" data-typewriter-sizer aria-hidden="true"></span>
+                </h1>
+                <p class="hero-role" data-profile="profession">Your Profession</p>
+                <p class="hero-description" data-profile="shortBio">Write Your Description Here</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">View My Projects <span
+                            aria-hidden="true">↗</span></a>
+                    <a class="button button-secondary" data-link="cv" href="assets/cv-template.txt" download>Download CV
+                        <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="social-row" data-social="hero" aria-label="Social media"></div>
+            </div>
+            <div class="hero-visual reveal reveal--left">
+                <div class="portrait-frame">
+                    <img class="portrait-image" data-image="profile" src="img/image.png" alt="Profile photo">
+                    <div class="portrait-tag">
+                        <span class="tag-sparkle" aria-hidden="true">✳</span>
+                        <span class="portrait-location">
+                            <span class="portrait-location-label">YOUR LOCATION</span>
+                            <span data-profile="location">Your City, Country</span>
+                        </span>
+                    </div>
+                </div>
+                <div class="floating-note">
+                    <span class="note-icon" aria-hidden="true">✦</span>
+                    <span>Crafting digital<br>experiences</span>
+                </div>
+                <span class="hero-orbit orbit-one" aria-hidden="true"></span>
+                <span class="hero-orbit orbit-two" aria-hidden="true"></span>
+            </div>
+            <a class="scroll-cue reveal reveal--up" href="#about"><span class="scroll-line"></span>Scroll to explore</a>
+        </section>
+
+        <section class="section section-muted" id="about">
+            <div class="container about-grid">
+                <div class="section-heading reveal reveal--left">
+                    <p class="eyebrow">01 / About Me</p>
+                    <h2>About <span class="accent-text">Me.</span></h2>
+                </div>
+                <div class="about-content reveal reveal--right">
+                    <p class="about-lead" data-profile="aboutLead">Write Your Description Here</p>
+                    <p data-profile="aboutText">Write Your Description Here</p>
+                    <div class="about-facts reveal-stagger">
+                        <div class="reveal reveal--up"><strong data-profile="yearsExperience">Your Years</strong><span>Years of experience</span>
+                        </div>
+                        <div class="reveal reveal--up"><strong data-profile="projectsCompleted">Your Projects</strong><span>Projects
+                                completed</span></div>
+                        <div class="reveal reveal--up"><strong data-profile="coffeeCount">Your Focus</strong><span>Creative focus</span></div>
+                    </div>
+                    <p class="interest-line reveal reveal--up"><span>Interests</span><span data-profile="interests">Your Interests</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-heading section-heading-row reveal reveal--down">
+                    <div>
+                        <p class="eyebrow">02 / Skills</p>
+                        <h2>Skills &amp; <span class="accent-text">Expertise.</span></h2>
+                    </div>
+                    <p class="section-intro">Write Your Skills Introduction Here</p>
+                </div>
+                <div class="skills-layout reveal-stagger">
+                    <div class="skill-panel reveal reveal--left">
+                        <div class="panel-title"><span class="panel-icon">{ }</span>
+                            <h3>Technical Skills</h3>
+                        </div>
+                        <div class="skill-list reveal-stagger" id="technical-skills"></div>
+                    </div>
+                    <div class="skill-panel reveal reveal--right">
+                        <div class="panel-title"><span class="panel-icon">✳</span>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <div class="soft-skill-list reveal-stagger" id="soft-skills"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-muted" id="services">
+            <div class="container">
+                <div class="section-heading section-heading-row reveal reveal--left">
+                    <div>
+                        <p class="eyebrow">03 / Services</p>
+                        <h2>How I can <span class="accent-text">help.</span></h2>
+                    </div>
+                    <p class="section-intro">Write Your Services Introduction Here</p>
+                </div>
+                <div class="service-grid reveal-stagger" id="service-grid"></div>
+            </div>
+        </section>
+
+        <section class="section section-muted" id="projects">
+            <div class="container">
+                <div class="section-heading section-heading-row reveal reveal--right">
+                    <div>
+                        <p class="eyebrow">04 / Selected Work</p>
+                        <h2>My Best <span class="accent-text">Projects.</span></h2>
+                    </div>
+                    <a class="text-link" data-link="github" href="#projects">Explore More <span
+                            aria-hidden="true">↗</span></a>
+                </div>
+                <div class="project-carousel" aria-label="Project showcase">
+                    <button class="carousel-arrow carousel-previous" type="button" aria-label="Previous projects"
+                        aria-controls="project-grid">←</button>
+                    <div class="project-grid reveal-stagger" id="project-grid" tabindex="0" role="region" aria-label="Project list">
+                    </div>
+                    <button class="carousel-arrow carousel-next" type="button" aria-label="Next projects"
+                        aria-controls="project-grid">→</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="journey">
+            <div class="container journey-grid">
+                <div class="journey-column">
+                    <div class="section-heading reveal reveal--left">
+                        <p class="eyebrow">05 / Education</p>
+                        <h2>My <span class="accent-text">Education.</span></h2>
+                    </div>
+                    <div class="timeline reveal-stagger" id="education-list"></div>
+                </div>
+                <div class="journey-column" id="experience">
+                    <div class="section-heading reveal reveal--right">
+                        <p class="eyebrow">06 / Experience</p>
+                        <h2>My <span class="accent-text">Experience.</span></h2>
+                    </div>
+                    <div class="timeline reveal-stagger" id="experience-list"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-muted" id="certificates">
+            <div class="container">
+                <div class="section-heading section-heading-row reveal reveal--zoom">
+                    <div>
+                        <p class="eyebrow">07 / Certificates</p>
+                        <h2>My <span class="accent-text">Certificates.</span></h2>
+                    </div>
+                    <p class="section-intro">Your certificates and achievements.</p>
+                </div>
+                <div class="certificate-grid reveal-stagger" id="certificate-grid"></div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="container contact-inner reveal reveal--zoom">
+                <p class="eyebrow">08 / Contact Me</p>
+                <h2>Have a project in mind?<br><span class="accent-text">Let's talk.</span></h2>
+                <p class="contact-copy" data-profile="contactText">Write Your Contact Message Here</p>
+                <a class="button button-primary contact-cta" data-link="email" href="mailto:your@email.com">Contact Me
+                    <span aria-hidden="true">↗</span></a>
+                <div class="contact-links reveal-stagger" id="contact-links"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer reveal reveal--down">
+        <div class="container footer-inner">
+            <a class="brand footer-brand" href="#home"><span class="brand-mark">Y</span><span
+                    data-profile="shortName">Your Name</span></a>
+            <p>Made with care and creativity. <span>© <span id="current-year"></span> <span data-profile="name">Your
+                        Full Name</span></span></p>
+            <div class="social-row footer-social" data-social="footer" aria-label="Social media"></div>
+        </div>
+    </footer>
+    <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+
+</html>

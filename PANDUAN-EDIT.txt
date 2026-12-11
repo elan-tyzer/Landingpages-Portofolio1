@@ -1,0 +1,60 @@
+PORTFOLIO TEMPLATE — EDITING GUIDE
+==================================
+
+1. RUN THE WEBSITE
+   Open index.html in your browser. No installation, server, framework, or
+   database is required. An internet connection is only needed for Google Fonts;
+   system fonts are used as a fallback.
+
+2. EDIT YOUR CONTENT
+   Open js/config.js in a text editor. This is the central configuration for your
+   name, profession, photo, description, skills, services, projects, education,
+   experience, certificates, contact details, theme, and CV.
+   Keep the surrounding quotes, commas, and brackets when editing values.
+
+3. UPDATE YOUR PROFILE
+   In profile, replace the placeholders:
+   - name: Your Full Name
+   - shortName: Your Name
+   - profession: Your Profession
+   - shortBio, aboutLead, aboutText: Write Your Description Here
+   - location: Your City, Country
+   - availability: Your Availability
+
+4. CHANGE YOUR PROFILE IMAGE
+   Put your own JPG, PNG, or WebP image in img, then update profile.photo.
+   Example: photo: "img/my-profile.jpg". Use a portrait-oriented image.
+
+5. EDIT SKILLS AND SERVICES
+   Add, remove, or rename entries in skills.technical and skills.soft. Technical
+   skill levels use values from 0 to 100. Edit services to list your services and
+   descriptions.
+
+6. ADD OR UPDATE PROJECTS
+   Each item in projects includes name, category, description, image, imageAlt,
+   technologies, demoUrl, and sourceUrl. Replace the placeholders such as
+   "Your Project Name", "Your Project Category", "Write Your Project Description
+   Here", and "https://your-project-url.example". Put local thumbnails in img and
+   update image paths. Add another project by copying an existing object.
+
+7. EDIT EDUCATION, EXPERIENCE, AND CERTIFICATES
+   Update the matching arrays in js/config.js. Duplicate an object to add another
+   entry, then replace each placeholder field.
+
+8. UPDATE CONTACT DETAILS AND SOCIAL LINKS
+   Set contact.email to your email address and contact.phone to your phone number.
+   Replace the Instagram, LinkedIn, and GitHub URLs with your profile URLs. A phone
+   number containing country code digits enables the WhatsApp link.
+
+9. ADD YOUR CV
+   Replace assets/cv-template.txt with your own PDF, for example
+   assets/my-cv.pdf, then update profile.cv to "assets/my-cv.pdf".
+
+10. CHANGE THE THEME AND COLORS
+    Set theme in js/config.js to "light", "dark", or "colorful". Visitors can also
+    switch themes using the button in the navigation. Theme colors are in
+    css/themes.css; layout and responsive styles are in css/style.css and
+    css/responsive.css.
+
+All sample images are local SVG placeholders in img. Refresh the browser after
+editing your files.
